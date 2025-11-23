@@ -1,0 +1,3 @@
+service: email-service
+dependencies:
+  - analytics-service
